@@ -1,0 +1,12 @@
+# Variables: number_list (List) - Stores 15 double-digit integers
+# n (Integer) - The number being evaluated in the loop
+number_list = [10, 15, 22, 33, 40, 57, 62, 71, 84, 99, 12, 25, 38, 41, 50]
+
+# Loop through each number
+for n in number_list:
+    # Check if number is even using modulo (%)
+    if (n % 2 == 0):
+        # Must convert integer n to string using str() to print with text
+        print(str(n) + " is even")
+    else:
+        print(str(n) + " is odd")
